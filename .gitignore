@@ -4,3 +4,9 @@ node_modules/
 dist/
 .env
 
+# OS / editor junk
+.DS_Store
+
+# Netlify local state
+frontend/.netlify/
+
